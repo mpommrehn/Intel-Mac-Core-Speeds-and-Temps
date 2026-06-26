@@ -1,0 +1,5 @@
+#import "XCPM/XCPMReader.h"
+#import "XCPM/XCPMHelper.h"
+#import "SMC/SMCReader.h"
+#import "GPU/GPUReader.h"
+#import "Power/PowerReader.h"

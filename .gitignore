@@ -1,0 +1,24 @@
+# Build outputs
+/build/
+*.o
+*.app
+*.xctest
+
+# SwiftPM
+/.build/
+/.swiftpm/
+Package.resolved
+
+# macOS
+.DS_Store
+*.xcuserstate
+
+# Local test artifacts
+/tmp/CPUCoresSpeed-*.csv
+*.xcresult
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*~
