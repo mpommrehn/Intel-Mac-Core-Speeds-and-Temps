@@ -225,4 +225,10 @@ Delete `~/Library/Application Support/CPUCoresSpeed/` to remove calibration tele
 
 ---
 
+## License
+
+**Proprietary — all rights reserved.** This repo is published for **portfolio viewing only** (e.g. hiring review). See [LICENSE](LICENSE) for terms. No reuse, distribution, or commercial use without written permission.
+
+---
+
 *Mark Pommrehn · Product Manager who Builds · Intel Mac survivor*
