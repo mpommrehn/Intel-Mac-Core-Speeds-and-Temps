@@ -1,21 +1,24 @@
 Copyright (c) 2025 Mark Pommrehn. All Rights Reserved.
 
-PROPRIETARY SOFTWARE — PORTFOLIO VIEWING ONLY
+PROPRIETARY SOFTWARE — ALL RIGHTS RESERVED
 
-This repository and all associated source code, documentation, assets, and
-derivative works (collectively, the "Software") are the exclusive property of
-Mark Pommrehn.
+This repository is published publicly on GitHub as a portfolio sample. The
+source code, documentation, assets, and derivative works (collectively, the
+"Software") remain the exclusive property of Mark Pommrehn. This is not open
+source: no MIT, Apache, or similar license applies.
 
-PERMITTED USE (PORTFOLIO)
+PERMITTED USE (PORTFOLIO VIEWING)
 
-You may view this repository and its contents for the sole purpose of
+Anyone may view this public repository and its contents for the purpose of
 evaluating Mark Pommrehn's professional work—for example, as part of a hiring
-or collaboration review ("Portfolio Review").
+or collaboration review ("Portfolio Review"). Public visibility does not grant
+any license to reuse the Software.
 
 You may not, without prior written permission from Mark Pommrehn:
 
   • Use, copy, modify, merge, publish, distribute, sublicense, or sell the
-    Software or any portion thereof;
+    Software or any portion thereof (including public forks that redistribute
+    this code);
   • Run, install, or deploy the Software except as necessary for a Portfolio
     Review on your own equipment;
   • Remove or alter copyright, license, or attribution notices;

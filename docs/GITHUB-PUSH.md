@@ -37,7 +37,7 @@ Verify:
 gh auth status
 ```
 
-### 3. Create the private repo and push
+### 3. Create the public repo and push
 
 From the project directory:
 
@@ -45,14 +45,14 @@ From the project directory:
 cd /Users/markpommrehn/CPUCoresSpeed
 
 gh repo create Intel-Mac-Core-Speeds-and-Temps \
-  --private \
+  --public \
   --source=. \
   --remote=origin \
   --description "Native macOS diagnostic for Intel MacBook Pros: clocks, thermals, power, idle-save vs thermal-throttle classification." \
   --push
 ```
 
-`--private` keeps the repo off public search; you can still share the URL with hiring reviewers.
+`--public` lets anyone with the link browse the portfolio. The proprietary [LICENSE](../LICENSE) still restricts reuse—GitHub visibility ≠ open source.
 
 ### 4. Optional — topics and homepage
 
@@ -70,8 +70,8 @@ gh repo edit mpommrehn/Intel-Mac-Core-Speeds-and-Temps \
 
 1. Go to https://github.com/new  
 2. **Repository name:** `Intel-Mac-Core-Speeds-and-Temps`  
-3. **Visibility:** Private  
-4. **Do not** initialize with README, .gitignore, or license (local repo already has them)  
+3. **Visibility:** Public  
+4. **Do not** initialize with README, .gitignore, or license (local repo already has a proprietary LICENSE)  
 5. Click **Create repository**
 
 ### 2. Authenticate git to GitHub
@@ -123,8 +123,9 @@ git push -u origin main
 
 ## After push — sharing for portfolio
 
-- **Private repo:** Settings → Collaborators → add reviewers, or copy the repo URL for anyone with your GitHub username who you've granted access.  
-- **Read-only for strangers:** Consider adding specific people as collaborators with read access, or temporarily making public if you're comfortable (license still restricts reuse).  
+- **Public repo URL:** `https://github.com/mpommrehn/Intel-Mac-Core-Speeds-and-Temps` — put this on your resume/LinkedIn; no collaborator invites needed.  
+- **GitHub license picker:** If GitHub asks, choose **Other** and point to the proprietary [LICENSE](../LICENSE)—do not select MIT/Apache.  
+- **Forks:** Strangers can fork on GitHub, but your LICENSE prohibits redistribution; you may disable forks in repo Settings → General if you prefer.  
 - **Release asset (optional):** Build a signed `.app` later; for now, reviewers clone and `./build.sh`.
 
 ---
